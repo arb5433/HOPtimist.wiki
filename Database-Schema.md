@@ -45,10 +45,12 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 name | string | not null
 countryId | int | not null
+typeId | int | not null
 created_at | timestamp | not null
 updated_at | timestamp| not null
 
 * `countryId` references the `countries` table
+* `typeId` references the `breweryTypes` table
 
 ## `beers`
 Column Name | Data Type | Details
@@ -59,6 +61,7 @@ breweryId | int | not null
 abv | int | 
 ibu | string | 
 styleId | int | not null
+description | string | 
 created_at | timestamp | not null
 updated_at | timestamp| not null
 
